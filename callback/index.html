@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>차 연결 중</title>
+</head>
+<body>
+<p id="m">차 연결 중입니다...</p>
+<script>
+(function () {
+  var q = window.location.search;
+  if (!q || (q.indexOf("code=") < 0 && q.indexOf("error=") < 0)) {
+    document.getElementById("m").textContent = "넘길 정보가 없습니다.";
+    return;
+  }
+  window.location.replace("https://luca.tail064c18.ts.net/tesla/callback" + q);
+})();
+</script>
+</body>
+</html>
